@@ -1,0 +1,12 @@
+camsense_x1:
+  ros__parameters:
+    port: /dev/ttyUSB0
+    baud: 115200
+    topic: scan
+    frame_id: lidar_link
+    num_bins: 360
+    angle_offset_deg: 180.0
+    reverse_direction: true
+    range_min: 0.08
+    range_max: 8.0
+    no_data_timeout: 2.0
